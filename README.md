@@ -1,47 +1,66 @@
-<div align="center">
+# 👋 Hi, I'm Sachida Dhar Dubey
 
-# Hi there, I'm Sachida Dhar Dubey 👋
+🚀 Full Stack Developer | 💻 Web Development Intern @ DIGIKIT | 🛠️ Building Scalable MERN & Next.js Applications
 
-**Software Developer** | Building clean, reliable & scalable web applications
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sachidadubey-181717?style=for-the-badge&logo=github)](https://github.com/Sachidadubey)
-[![Email](https://img.shields.io/badge/Email-sachidanand2580%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachidanand2580@gmail.com)
-
-</div>
+📍 Bengaluru, India
 
 ---
 
-### About Me
-- 👨‍💻 Software Developer focused on modern web & backend engineering
-- 🌱 Continuously learning system design, performance optimization, and clean architecture
-- 💬 Open to collaborating on interesting web & full-stack projects
+### 🌟 About Me
+
+- 🔧 I build **full-stack web applications** with **React, Next.js, Node.js, Express.js, and MongoDB**
+- 💼 Currently working as a **Web Development Intern at DIGIKIT** (Next.js, CMS & API integrations)
+- 🤖 Built **BugPilot AI** — an AI-powered debugging SaaS platform with Google Gemini API, Redis & Razorpay
+- 🌍 Built **Wanderlust** — a full-stack travel listing & booking platform with Razorpay, Mapbox & Cloudinary
+- 🏆 Solved **300+ DSA problems** on LeetCode & CodeChef using **Java** | **OCI 2025 AI Foundations Associate**
 - 📫 Reach me at **sachidanand2580@gmail.com**
 
 ---
 
-### Tech Stack
+### 🧠 Tech Stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Programming**
 
-*(Update or add badges above to match your exact stack.)*
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java" alt="JavaScript, Java" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap" alt="React, Next.js, HTML, CSS, Bootstrap" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis" alt="Node.js, Express, MongoDB, Redis" />
+</p>
+
+**Tools & Deployment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel" alt="Git, GitHub, Postman, VS Code, Vercel" />
+</p>
 
 ---
 
-### GitHub Stats
+### 🚀 Featured Projects
+
+- **BugPilot AI — AI-Powered Debugging SaaS Platform**  
+  `MERN Stack` · `Google Gemini API` · `Redis` · `Razorpay` · `JWT & RBAC` · `VS Code & Chrome Extensions`
+
+- **Wanderlust — Travel Listing & Booking Platform**  
+  `Node.js` · `Express.js` · `MongoDB` · `EJS` · `Cloudinary` · `Mapbox` · `Razorpay` · `Nodemailer`
+
+---
+
+### 📊 GitHub Stats
 
 <div align="center">
 
 ![Sachidadubey's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachidadubey&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Sachidadubey&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachidadubey&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
